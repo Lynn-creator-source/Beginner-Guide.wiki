@@ -41,7 +41,7 @@
 ```yarn install```
 5. 在文件管理器中查看项目根目录是否存在 node_modules，输入
 ```dir node_modules ```
-出文件夹内容（如各种依赖包名称），说明依赖包安装成功
+若出现文件夹名称（如各种依赖包名称），说明依赖包安装成功
 ## 三、账户注册
 ### 3.1 GitHub账户
 1. 打开官网 [GitHub](https://github.com/ "访问官网")
@@ -65,14 +65,14 @@
 4. 在项目目录下输入以下命令：！[跳转页面]（**url路径**）
 ```git clone 你复制的仓库的url地址```
 5. 在存放仓库的文件夹查找，是否新增你克隆仓库名的文件夹，若有，clone 成功！[跳转页面]（**url路径**）
-6. 如果你之前复制过该仓库，在github网页更新了内容，想要把远程更新同步到本地，执行以下操作
-①```cd 你的仓库本地地址```
-②```git pull origin main #执行 git pull 命令，将 GitHub 上的最新 Wiki 内容同步到本地```
-③如果你的默认分支是master ，则执行```git pull origin master```
+6. 如果你之前复制过该仓库，在github网页更新了内容，想要把远程更新同步到本地，执行以下操作:
+* ```cd 你的仓库本地地址```
+* ```git pull origin main #执行 git pull 命令，将 GitHub 上的最新 Wiki 内容同步到本地```
+* 如果你的默认分支是master ，则执行```git pull origin master```
 ##### 本地修改仓库
 1. 创建新分支专门用于本次修改！[跳转页面]（**url路径**）
-```cd 克隆的仓库本地地址```
-```git checkout -b 新分支名（如new-feather）```
+*  ```cd 克隆的仓库本地地址```
+* ```git checkout -b 新分支名（如new-feather）```
 2. 本地修改代码后，完成并保存
 ##### 将本地修改内容上传至GitHub
 ```git add . #上传所有修改的文件```
