@@ -59,21 +59,25 @@
 1. 登录账户，在顶部搜索框输入"camthink-ai/wiki-documents（要复制的仓库路径）"！[跳转页面]（GitHub\new repository description.png）
 2. 点击仓库右上角的fork按钮，将仓库复制到自己账号！[跳转页面]（GitHub\new repository description.png）
 ##### 将已有的GitHub仓库克隆到本地
-1. 在GitHub进入你要克隆的仓库，点击右上角code按钮！[跳转页面]（**code url路径**）
-2. 点击复制按钮，复制仓库的url！[跳转页面]（**url路径**）
+1. 在GitHub进入你要克隆的仓库，点击右上角code按钮！[跳转页面]（GitHub\code.png）
+2. 点击复制按钮，复制仓库的url！[跳转页面]（GitHub\url.png）
 3. win+R ，输入cmd 打开命令行窗口 ```cd 你想要存放仓库的本地文件夹地址```
 4. 在项目目录下输入以下命令：！[跳转页面]（**url路径**）
 ```git clone 你复制的仓库的url地址```
-5. 在存放仓库的文件夹查找，是否新增你克隆仓库名的文件夹，若有，clone 成功！[跳转页面]（**url路径**）
+5. 在存放仓库的文件夹查找，是否新增你克隆仓库名的文件夹，若有，clone 成功
 6. 如果你之前复制过该仓库，在github网页更新了内容，想要把远程更新同步到本地，执行以下操作:
 * ```cd 你的仓库本地地址```
 * ```git pull origin main #执行 git pull 命令，将 GitHub 上的最新 Wiki 内容同步到本地```
 * 如果你的默认分支是master ，则执行```git pull origin master```
 ##### 本地修改仓库
-1. 创建新分支专门用于本次修改！[跳转页面]（**url路径**）
+1. 创建新分支专门用于本次修改！
 *  ```cd 克隆的仓库本地地址```
 * ```git checkout -b 新分支名（如new-feather）```
 2. 本地修改代码后，完成并保存
+3. 本地运行项目:
+```yarn start```
+4. 中英文转换：
+先运行```yarn build ```，再运行```npm run serve```
 ##### 将本地修改内容上传至GitHub
 ```git add . #上传所有修改的文件```
 ```git commit -m "描述你的修改，比如，修改产品说明" #提交说明```
